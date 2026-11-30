@@ -192,7 +192,7 @@ const WavyBottomDivider = () => (
         <div className="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop py-12 gap-gutter max-w-container-max mx-auto">
           <div className="flex flex-col items-center md:items-start gap-4">
             <div className="flex items-center gap-2">
-              <img alt="HBC Logo" className="h-8 w-auto invert" src="/hbc-logo.svg" />
+              <img alt="HBC Logo" className="h-8 w-auto brightness-0 invert" src="/HBC%20Logo%202026.png" />
               <span className="font-headline-sm text-white">HBC</span>
             </div>
             <p className="font-body-md text-white/60 max-w-xs text-center md:text-left">Empowering safe environment creators since 2010.</p>

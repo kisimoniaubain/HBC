@@ -1011,7 +1011,7 @@ const activeContent = survivorOptions[activeTab];
       <footer className="bg-primary-container text-white py-section-gap px-margin-mobile md:px-margin-desktop mt-auto">
         <div className="max-w-container-max mx-auto w-full flex flex-col items-center">
           <div className="flex items-center gap-3 mb-12">
-            <img alt="HBC Logo" className="h-10 w-auto brightness-0 invert" src="/hbc-logo.svg" />
+            <img alt="HBC Logo" className="h-10 w-auto brightness-0 invert" src="/HBC%20Logo%202026.png" />
             <span className="font-headline-sm text-headline-sm text-white">HBC</span>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-5 gap-12 w-full text-center md:text-left mb-16">

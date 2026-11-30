@@ -95,7 +95,7 @@ const socialLinks = [
       className="mb-8 flex shrink-0 items-center gap-1 lg:mr-8 xl:mr-10"
     >
       <img
-        src="/hbc-logo.svg"
+        src="/HBC%20Logo%202026.png"
         alt="Humanity Beyond Crisis home"
         className="h-16 w-auto object-contain brightness-0 invert md:h-20"
       />

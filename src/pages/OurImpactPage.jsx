@@ -880,7 +880,7 @@ const WavyBottomDivider = () => (
       <footer className="w-full py-section-gap px-margin-mobile md:px-margin-desktop bg-primary flex flex-col md:flex-row justify-between items-start md:items-center gap-base border-t border-on-primary-fixed-variant">
         <div className="max-w-xs">
           <div className="flex items-center gap-3 mb-6">
-            <img alt="HBC Logo" className="h-8 w-auto brightness-0 invert" src="/hbc-logo.svg" />
+            <img alt="HBC Logo" className="h-8 w-auto brightness-0 invert" src="/HBC%20Logo%202026.png" />
             <span className="font-headline-sm text-headline-sm text-white">HBC</span>
           </div>
           <p className="text-on-primary-container text-sm mb-4">Dedicated to creating safe, sustainable environments for humanity to thrive globally.</p>

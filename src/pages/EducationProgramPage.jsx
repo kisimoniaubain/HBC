@@ -710,8 +710,8 @@ const activeProgramContent = programOptions[activeProgram];
           <div className="md:col-span-1">
             <div className="flex items-center gap-2 mb-6">
               <img alt="HBC Logo"
-                   className="h-8 w-auto brightness-0 invert" 
-                   src="/hbc-logo.svg" />
+                   className="h-8 w-auto brightness-0 invert"
+                   src="/HBC%20Logo%202026.png" />
               <span className="font-headline-sm text-headline-sm text-white">HBC</span>
             </div>
             <p className="font-body-md text-body-md opacity-70">Creating sustainable futures through education, advocacy, and direct community action.</p>

@@ -27,7 +27,7 @@ export default function ReportViewer() {
         <a href="/" className="flex shrink-0 items-center gap-1">
 
           <img
-            src="/hbc-logo.svg"
+            src="/HBC%20Logo%202026.png"
             alt="HBC logo"
             className="h-14 w-auto object-contain brightness-0 invert md:h-16"
           />

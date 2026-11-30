@@ -120,7 +120,7 @@ function SiteNavbar({ activePage = 'home' }) {
       className="flex items-center gap-1 shrink-0 lg:mr-8 xl:mr-10"
     >
       <img
-        src="/hbc-logo.svg"
+        src="/HBC%20Logo%202026.png"
         alt="Humanity Beyond Crisis home"
         className="h-12 sm:h-14 md:h-20 w-auto object-contain"
       />
@@ -335,7 +335,7 @@ function SiteNavbar({ activePage = 'home' }) {
           <div className="flex items-center gap-2 md:gap-3 shrink-0 lg:mr-8 xl:mr-10">
           <a href="/" className="flex items-center gap-3 shrink-0">
             <img
-              src="/hbc-logo.svg"
+              src="/HBC%20Logo%202026.png"
               alt="HBC Logo"
               className="h-14 md:h-16 w-auto object-contain"
             />

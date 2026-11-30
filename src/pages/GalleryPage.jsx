@@ -925,7 +925,7 @@ function GalleryPage() {
             <img
               alt="HBC Logo White"
               className="h-8 w-auto brightness-0 invert"
-              src="/hbc-logo.svg"
+              src="/HBC%20Logo%202026.png"
             />
 
             <span className="font-headline-sm text-headline-sm text-white">

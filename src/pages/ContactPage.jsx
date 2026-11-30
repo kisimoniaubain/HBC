@@ -617,7 +617,7 @@ const handleSubmit = async (event) => {
           <img
             alt="HBC Footer Logo"
             className="h-16 w-auto opacity-80 brightness-0 invert"
-            src="/hbc-logo.svg"
+            src="/HBC%20Logo%202026.png"
           />
 
           <h2 className="mt-4 font-headline-md text-headline-md">

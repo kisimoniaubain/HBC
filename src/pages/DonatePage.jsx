@@ -565,7 +565,7 @@ function DonatePage() {
 
       <footer className="bg-tertiary text-on-tertiary w-full px-margin-mobile md:px-margin-desktop py-section-gap flex flex-col items-center text-center gap-12">
         <div className="flex flex-col items-center gap-4">
-          <img alt="HBC Footer Logo" className="h-16 w-auto brightness-0 invert opacity-80" src="/hbc-logo.svg" />
+          <img alt="HBC Footer Logo" className="h-16 w-auto opacity-80 brightness-0 invert" src="/HBC%20Logo%202026.png" />
           <h2 className="font-headline-md text-headline-md">Humanity Beyond Crisis</h2>
           <p className="font-body-md text-body-md opacity-70 max-w-lg">Dedicated to humanitarian integrity and creating sustainable safety for the world's most vulnerable populations since 2012.</p>
         </div>

@@ -1165,7 +1165,7 @@ function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-5 gap-16 mb-20">
             <div className="col-span-1 md:col-span-1">
               <div className="mb-8 flex items-center gap-3">
-                <img src="/hbc-logo.svg"
+                <img src="/HBC%20Logo%202026.png"
                     alt="HBC Logo"
                     className="h-14 md:h-16 w-auto object-contain brightness-0 invert" />
                 <div className="flex flex-col leading-none">
